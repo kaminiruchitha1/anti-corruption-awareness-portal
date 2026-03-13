@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report Corruption</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img src="images/logo.png" alt="Anti-Corruption Logo">
+                <span>Anti-Corruption Awareness</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="laws.html">Laws</a></li>
+                <li><a href="report.html" class="active">Report</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h1>Report Corruption</h1>
+        </section>
+
+        <section class="report-form-section">
+            <div class="container">
+                <div class="form-container">
+                    <form id="corruptionReportForm" action="php/report_submit.php" method="POST">
+                        <div class="form-group">
+                            <label for="name">Full Name (Optional if anonymous)</label>
+                            <input type="text" id="name" name="name" placeholder="Enter your name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address (Optional if anonymous)</label>
+                            <input type="email" id="email" name="email" placeholder="Enter your email">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number (Optional)</label>
+                            <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="incident_date">Date of Incident</label>
+                            <input type="date" id="incident_date" name="incident_date" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="location">Location of Incident</label>
+                            <input type="text" id="location" name="location" placeholder="Enter location" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="department">Department/Organization Involved</label>
+                            <input type="text" id="department" name="department" placeholder="Enter department name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="incident_type">Type of Corruption</label>
+                            <select id="incident_type" name="incident_type" required>
+                                <option value="">Select type</option>
+                                <option value="bribery">Bribery</option>
+                                <option value="embezzlement">Embezzlement</option>
+                                <option value="fraud">Fraud</option>
+                                <option value="nepotism">Nepotism</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="description">Description of Incident</label>
+                            <textarea id="description" name="description" rows="6" placeholder="Provide detailed description of the incident" required></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="evidence">Evidence (if any)</label>
+                            <input type="file" id="evidence" name="evidence" accept=".pdf,.doc,.docx,.jpg,.jpeg,.png">
+                            <small>Max file size: 5MB</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label>
+                                <input type="checkbox" name="anonymous" value="1"> I want to report anonymously
+                            </label>
+                        </div>
+
+                        <div class="form-group">
+                            <label>
+                                <input type="checkbox" name="terms" required> I confirm that the information provided is true to the best of my knowledge
+                            </label>
+                        </div>
+
+                        <button type="submit" class="submit-btn">Submit Report</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <!-- Same footer as index.html -->
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="laws.html">Anti-Corruption Laws</a></li>
+                    <li><a href="report.html">Report Corruption</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <p><i class="fas fa-phone"></i> Toll-Free: 1800-123-4567</p>
+                <p><i class="fas fa-envelope"></i> report@anticorruption.gov</p>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Anti-Corruption Awareness. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
